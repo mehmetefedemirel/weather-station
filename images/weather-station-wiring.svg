@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720">
+  <rect width="1100" height="720" fill="#f7fafc"/>
+  <style>
+    .box{fill:#ffffff;stroke:#1e3a5f;stroke-width:3;rx:22;filter:url(#s)}
+    .title{font-family:Arial, sans-serif;font-size:26px;font-weight:700;fill:#172033}
+    .text{font-family:Arial, sans-serif;font-size:18px;fill:#334155}
+    .pin{font-family:Arial, sans-serif;font-size:15px;fill:#0f766e;font-weight:700}
+    .wire{stroke:#0f766e;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .wire2{stroke:#f59e0b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .wire3{stroke:#1e3a5f;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  </style>
+  <defs>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#1e3a5f" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <text x="550" y="52" text-anchor="middle" class="title">Hava Bilgi Sistemi Prototipi - Temel Bağlantı Şeması</text>
+
+  <rect x="420" y="170" width="260" height="340" class="box"/>
+  <text x="550" y="215" text-anchor="middle" class="title">Arduino Uno</text>
+  <text x="455" y="265" class="pin">D2  → DHT22 DATA</text>
+  <text x="455" y="300" class="pin">A0  → MQ135 AO</text>
+  <text x="455" y="335" class="pin">A4  → SDA</text>
+  <text x="455" y="370" class="pin">A5  → SCL</text>
+  <text x="455" y="405" class="pin">D10 → SD CS</text>
+  <text x="455" y="440" class="pin">D11/D12/D13 → SPI</text>
+  <text x="455" y="475" class="pin">5V / GND → Modüller</text>
+
+  <rect x="80" y="120" width="220" height="120" class="box"/>
+  <text x="190" y="165" text-anchor="middle" class="title">DHT22</text>
+  <text x="190" y="198" text-anchor="middle" class="text">Sıcaklık / Nem</text>
+  <text x="190" y="222" text-anchor="middle" class="pin">DATA → D2</text>
+
+  <rect x="80" y="300" width="220" height="120" class="box"/>
+  <text x="190" y="345" text-anchor="middle" class="title">MQ135</text>
+  <text x="190" y="378" text-anchor="middle" class="text">Hava Kalitesi</text>
+  <text x="190" y="402" text-anchor="middle" class="pin">AO → A0</text>
+
+  <rect x="80" y="500" width="220" height="120" class="box"/>
+  <text x="190" y="545" text-anchor="middle" class="title">SD Kart</text>
+  <text x="190" y="578" text-anchor="middle" class="text">Veri Kaydı</text>
+  <text x="190" y="602" text-anchor="middle" class="pin">CS/SPI → D10-D13</text>
+
+  <rect x="800" y="120" width="220" height="120" class="box"/>
+  <text x="910" y="165" text-anchor="middle" class="title">BMP280</text>
+  <text x="910" y="198" text-anchor="middle" class="text">Basınç</text>
+  <text x="910" y="222" text-anchor="middle" class="pin">SDA/SCL → A4/A5</text>
+
+  <rect x="800" y="360" width="220" height="120" class="box"/>
+  <text x="910" y="405" text-anchor="middle" class="title">16x2 I2C LCD</text>
+  <text x="910" y="438" text-anchor="middle" class="text">Anlık Gösterim</text>
+  <text x="910" y="462" text-anchor="middle" class="pin">SDA/SCL → A4/A5</text>
+
+  <path d="M300 180 C350 180 370 245 420 265" class="wire"/>
+  <path d="M300 360 C350 360 370 300 420 300" class="wire2"/>
+  <path d="M300 560 C360 560 380 430 420 430" class="wire3"/>
+  <path d="M680 335 C735 300 750 185 800 185" class="wire"/>
+  <path d="M680 370 C735 390 750 420 800 420" class="wire2"/>
+
+  <text x="550" y="665" text-anchor="middle" class="text">Not: Modül voltajları modele göre kontrol edilmelidir. Ortak GND bağlantısı kullanılmalıdır.</text>
+</svg>
